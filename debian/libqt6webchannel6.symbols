@@ -83,7 +83,7 @@ libQt6WebChannel.so.6 libqt6webchannel6 #MINVER#
  _ZNK20QMetaObjectPublisher12blockUpdatesEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QMetaObjectPublisher12unwrapObjectERK7QString@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QMetaObjectPublisher13unwrapVariantERK8QVariant@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QMetaObjectPublisher14PropertyUpdate15propertyIndicesERK5QHashIi4QSetIiEE@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZNK20QMetaObjectPublisher14PropertyUpdate15propertyIndicesERK5QHashIi4QSetIiEE@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QMetaObjectPublisher15conversionScoreERK10QJsonValuei@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QMetaObjectPublisher16broadcastMessageERK11QJsonObject@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QMetaObjectPublisher19deleteWrappedObjectEP7QObject@Qt_6_PRIVATE_API 6.12.0
@@ -92,7 +92,7 @@ libQt6WebChannel.so.6 libqt6webchannel6 #MINVER#
  _ZNK20QMetaObjectPublisher9unwrapMapE4QMapI7QString8QVariantE@Qt_6_PRIVATE_API 6.12.0
  _ZNK28QWebChannelAbstractTransport10metaObjectEv@Qt_6 6.12.0
  _ZTI11QWebChannel@Qt_6 6.12.0
- _ZTI18QWebChannelPrivate@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTI18QWebChannelPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTI20QMetaObjectPublisher@Qt_6_PRIVATE_API 6.12.0
  _ZTI28QWebChannelAbstractTransport@Qt_6 6.12.0
  _ZTS11QWebChannel@Qt_6 6.12.0
@@ -100,6 +100,6 @@ libQt6WebChannel.so.6 libqt6webchannel6 #MINVER#
  _ZTS20QMetaObjectPublisher@Qt_6_PRIVATE_API 6.12.0
  _ZTS28QWebChannelAbstractTransport@Qt_6 6.12.0
  _ZTV11QWebChannel@Qt_6 6.12.0
- _ZTV18QWebChannelPrivate@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZTV18QWebChannelPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTV20QMetaObjectPublisher@Qt_6_PRIVATE_API 6.12.0
  _ZTV28QWebChannelAbstractTransport@Qt_6 6.12.0

@@ -47,5 +47,5 @@ libQt6WebChannelQuick.so.6 libqt6webchannelquick6 #MINVER#
  _ZTS18QWebChannelPrivate@Qt_6 6.12.0
  _ZTS22QQmlWebChannelAttached@Qt_6_PRIVATE_API 6.12.0
  _ZTV14QQmlWebChannel@Qt_6 6.12.0
- _ZTV18QWebChannelPrivate@Qt_6 6.12.0
+ (optional)_ZTV18QWebChannelPrivate@Qt_6 6.12.0
  _ZTV22QQmlWebChannelAttached@Qt_6_PRIVATE_API 6.12.0
